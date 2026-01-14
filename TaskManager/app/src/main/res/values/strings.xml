@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Task Manager</string>
+    
+    <string name="sign_up">Sign Up</string>
+    <string name="log_in">Log In</string>
+    <string name="user_name">User Name:</string>
+    <string name="email">Email:</string>
+    <string name="password">Password:</string>
+    <string name="confirm_password">Confirm Password:</string>
+    <string name="role">Role:</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    
+    <string name="role_employee">Employee</string>
+    <string name="role_boss">Boss</string>
+    
+    <string name="welcome_employee">Welcome Employee</string>
+    <string name="welcome_boss">Welcome Boss</string>
+    
+    <string name="logout">Logout</string>
+</resources>

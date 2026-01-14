@@ -1,0 +1,12 @@
+{
+    "java.project.sourcePaths": [
+        "app/src/main/java"
+    ],
+    "java.project.outputPath": "app/build/classes",
+    "java.project.referencedLibraries": [
+        "app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/*.jar",
+        "${env:ANDROID_HOME}/platforms/android-32/android.jar"
+    ],
+    "java.compile.nullAnalysis.mode": "disabled",
+    "java.configuration.updateBuildConfiguration": "automatic"
+}
